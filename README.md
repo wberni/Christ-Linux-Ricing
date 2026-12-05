@@ -6,7 +6,7 @@
 
 ## Linux Prompt
 
-<img src="images/promptImage.png" alt="Custom Linux prompt">
+<img src="images/prompt.png" alt="Custom Linux prompt">
 
 To set up this prompt, follow the instructions in [`promptSteps.txt`](promptSteps.txt), located in this repository.
 
