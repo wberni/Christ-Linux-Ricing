@@ -6,7 +6,7 @@
 
 ## Linux Prompt
 
-\<img src="images/promptImage.png" alt="Custom Linux prompt">
+<img src="images/promptImage.png" alt="Custom Linux prompt">
 
 To set up this prompt, follow the instructions in [`promptSteps.txt`](promptSteps.txt), located in this repository.
 
@@ -14,7 +14,7 @@ To set up this prompt, follow the instructions in [`promptSteps.txt`](promptStep
 
 ## Fastfetch
 
-\<img src="images/fastfetch.png" alt="Custom Fastfetch configuration">
+<img src="images/fastfetch.png" alt="Custom Fastfetch configuration">
 
 Fastfetch is a command-line tool that displays information about your system. This section explains how to customize its appearance to match the configuration shown above.
 
