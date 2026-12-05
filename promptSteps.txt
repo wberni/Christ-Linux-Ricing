@@ -1,0 +1,50 @@
+# ==========================================
+# Add this at the end of ~/.bashrc
+# ==========================================
+
+__prompt_command() {
+    local status=$?
+
+    __local_ip=$(hostname -I 2>/dev/null | awk '{print $1}')
+
+if [ "$status" -eq 0 ]; then
+    __status_symbol='✓'
+    __status_r=80
+    __status_g=230
+    __status_b=120
+else
+    __status_symbol='✗'
+    __status_r=255
+    __status_g=65
+    __status_b=85
+fi }
+
+PROMPT_COMMAND=__prompt_command
+
+# Ubuntu: Navy blue
+PS1='\[\e[48;2;18;32;54m\]\[\e[38;2;185;215;255m\]  '
+
+# Separator: Petroleum blue
+PS1+='\[\e[38;2;18;32;54m\]\[\e[48;2;24;45;72m\]'
+
+# Username
+PS1+='\[\e[38;2;220;235;255m\] \u '
+
+# Separator: Steel Blue
+PS1+='\[\e[38;2;24;45;72m\]\[\e[48;2;31;59;91m\]'
+
+# IP
+PS1+='\[\e[38;2;205;225;250m\] ${__local_ip:-sin-ip} '
+
+# Separator: Smooth eléctrical blue
+PS1+='\[\e[38;2;31;59;91m\]\[\e[48;2;42;75;112m\]'
+
+# Directory
+PS1+='\[\e[38;2;225;238;255m\]  \w '
+
+# Indicator
+PS1+='\[\e[38;2;${__status_r};${__status_g};${__status_b}m\]${__status_symbol} '
+
+# Close
+PS1+='\[\e[38;2;42;75;112m\]\[\e[49m\]\[\e[0m\] \$ '
+fastfetch

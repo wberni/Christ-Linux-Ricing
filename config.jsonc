@@ -1,0 +1,137 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "type": "file",
+        "source": "~/.config/fastfetch/Cross.txt",
+        "color": {
+            "1": "38;2;55;105;175",
+            "2": "38;2;135;200;250"
+        },
+        "padding": {
+            "top": 1,
+            "left": 2
+        }
+    },
+    "display": {
+        "separator": " ",
+        "constants": [
+            "\u001b[38;2;45;85;145m\u001b[1m",
+            "\u001b[38;2;55;105;170m\u001b[1m",
+            "\u001b[38;2;65;125;190m\u001b[1m",
+            "\u001b[38;2;75;145;205m\u001b[1m",
+            "\u001b[38;2;90;160;215m\u001b[1m",
+            "\u001b[38;2;105;175;225m\u001b[1m",
+            "\u001b[38;2;120;185;235m\u001b[1m",
+            "\u001b[38;2;135;195;240m\u001b[1m",
+            "\u001b[38;2;150;205;245m\u001b[1m",
+            "\u001b[38;2;170;215;250m\u001b[1m",
+            "┌──────",
+            "───────",
+            "──────┐"
+        ],
+        "percent": {
+            "type": 9,
+            "color": {
+                "green": "#51bcfe",
+                "yellow": "#78b9f4",
+                "red": "#a6c9f8"
+            }
+        }
+    },
+    "modules": [
+        "break",
+        {
+            "type": "custom",
+            "format": " \u001b[38;2;55;105;175m  █ ███ ███ █ █ ███   █   ███ █ █ ███ ███   █ █\u001b[0m           \n\u001b[72C\u001b[38;2;70;130;195m  █ █   █   █ █ █     █   █ █ █ █ █   █     █ █\u001b[0m           \n\u001b[72C\u001b[38;2;90;155;215m  █ ██  ███ █ █ ███   █   █ █ █ █ ██  ███   █ █\u001b[0m           \n\u001b[72C\u001b[38;2;115;180;230m█ █ █     █ █ █   █   █   █ █ █ █ █     █   █ █\u001b[0m           \n\u001b[72C\u001b[38;2;150;205;245m██  ███ ███ ███ ███   ███ ███  █  ███ ███   ███\u001b[0m           "
+        },
+        {
+            "type": "custom",
+            "format": "{$1}{$11}{$2}{$12}{$3}{$12}{$4}{$12}{$5}{$12}{$6}{$12}{$7}{$12}{$8}{$12}{$9}{$12}{$10}{$13} Hw "
+        },
+        {
+            "type": "host",
+            "key": "{$1}├   PC        "
+        },
+        {
+            "type": "board",
+            "key": "{$2}├ 󱔼  Board     "
+        },
+        {
+            "type": "cpu",
+            "key": "{$3}├   CPU       "
+        },
+        {
+            "type": "gpu",
+            "key": "{$4}├ 󰾲  GPU       ",
+            "hideType": "integrated"
+        },
+        {
+            "type": "battery",
+            "key": "{$6}├ 󰢟  Battery   ",
+            "format": "{manufacturer} {model-name} ({capacity})"
+        },
+        {
+            "type": "memory",
+            "key": "{$7}├   Memory    ",
+            "percent": {
+                "type": 3,
+                "green": 30,
+                "yellow": 70
+            }
+        },
+        {
+            "type": "disk",
+            "key": "{$9}└   System Disk   ",
+            "folders": "/",
+            "percent": {
+                "type": 3,
+                "green": 30,
+                "yellow": 70
+            }
+        },
+        {
+            "type": "custom",
+            "format": "{$10}{$11}{$9}{$12}{$8}{$12}{$7}{$12}{$6}{$12}{$5}{$12}{$4}{$12}{$3}{$12}{$2}{$12}{$1}{$13} Sw "
+        },
+        {
+            "type": "os",
+            "key": "{$10}├   Distro    ",
+            "format": "{name} {build-id} ({codename}) {arch}"
+        },
+        {
+            "type": "kernel",
+            "key": "{$10}├   Kernel    "
+        },
+        {
+            "type": "shell",
+            "key": "{$8}├   Shell     "
+        },
+        {
+            "type": "de",
+            "key": "{$5}└   DE        "
+        },
+        {
+            "type": "custom",
+            "format": "{$1}{$11}{$2}{$12}{$3}{$12}{$4}{$12}{$5}{$12}{$6}{$12}{$7}{$12}{$8}{$12}{$9}{$12}{$10}{$13} Conn"
+        },
+        {
+            "type": "bluetooth",
+            "key": "{$1}├ 󰂱  Bluetooth ",
+            "format": "{1} - {4}"
+        },
+        {
+            "type": "wifi",
+            "key": "{$2}├   WiFi      ",
+            "format": "{4} - {7} - {13} GHz - {10}",
+            "showErrors": "never"
+        },
+        {
+            "type": "localip",
+            "key": "{$6}└ 󰩟  Local IP  ",
+            "format": "{1} - {3}",
+            "showMac": true
+        },
+        "break",
+        "break"
+    ]
+}
